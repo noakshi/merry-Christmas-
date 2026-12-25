@@ -1,0 +1,76 @@
+[
+  {
+    "path": "App.tsx",
+    "file": {
+      "file_name": "/mnt/data/src/App.tsx",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  },
+  {
+    "path": "assets/00ba96ca59a695a0-image_301edd435a59.webp",
+    "file": {
+      "file_name": "resource/image_301edd435a59.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/981436001_1503174498572840_5769425484105559239_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=108&_nc_ohc=RE_49xoC8GEQ7kNvwECu4fr&sdl=0&ccb=14-4&oh=00_AQVUFYKEr5asCGfeclcOEC1wp5qQ8EDsL5Omx2L-feQOLQ&oe=6B33D6D3&_nc_sid=a21977",
+      "width": 2048,
+      "height": 1152,
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-ad329c67a7ff93990120c88e5eeb5cfee71498ac80e500ae/actions"
+        }
+      ],
+      "source_tools": [
+        "app_677161716696.records_collections",
+        "app_677161716696.records_list",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "assets/67b4fb29e31d5561-image_1831e9f7d4fa.webp",
+    "file": {
+      "file_name": "resource/image_1831e9f7d4fa.webp",
+      "storage_handle": "",
+      "storage_type": "EVERSTORE",
+      "mime": "image/webp",
+      "href": "https://scontent.xx.fbcdn.net/v/t39.105495-1/981719301_2617933628700919_5428278876347052343_n.webp?_nc_ht=scontent.xx.fbcdn.net&_nc_cat=107&_nc_ohc=xCaNl4R8Y8cQ7kNvwFafdHP&sdl=0&ccb=14-4&oh=00_AQW8DheYWZytJddJOdmEv2ucEICeiNQrko3ZhqOAAI5h8g&oe=6B33AA92&_nc_sid=a21977",
+      "width": 2048,
+      "height": 1152,
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-ad329c67a7ff93990120c88e5eeb5cfee71498ac80e500ae/actions"
+        }
+      ],
+      "source_tools": [
+        "app_677161716696.records_collections",
+        "app_677161716696.records_list",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.image_gen",
+        "container.validate_react_artifact"
+      ],
+      "media_origin": "DIFFUSION"
+    }
+  },
+  {
+    "path": "index.css",
+    "file": {
+      "file_name": "/mnt/data/src/index.css",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  }
+]
